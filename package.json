@@ -1,0 +1,14 @@
+{
+  "name": "mf-core-repro-sdk-esm-sibling-link-race",
+  "private": true,
+  "type": "module",
+  "version": "0.0.0",
+  "scripts": {
+    "diamond": "node --experimental-vm-modules ./load.mjs modules/diamond",
+    "control": "node --experimental-vm-modules ./load.mjs modules/control",
+    "cycle": "node --experimental-vm-modules ./load.mjs modules/cycle"
+  },
+  "dependencies": {
+    "@module-federation/runtime": "2.9.0"
+  }
+}
